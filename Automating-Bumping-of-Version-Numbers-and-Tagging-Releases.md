@@ -30,3 +30,8 @@ mvn checkout v0.5.2
 mvn clean install
 mvn checkout master
 ```
+
+alternatively you can add a pre-cooked jar to the maven repo on the build server:
+```
+mvn install:install-file -DgroupId=org.rascalmpl -DartifactId=value -Dversion=0.5.2 -Dpackaging=jar -Dfile=/ufs/jurgenv/value-0.5.2.jar
+```
