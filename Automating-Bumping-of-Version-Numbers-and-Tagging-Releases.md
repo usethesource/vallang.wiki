@@ -1,5 +1,3 @@
-# Automating Bumping Version Numbers and Tagging
-
 For deploying releases, please use the `mvn release:prepare` command of the [maven release plugin](https://maven.apache.org/maven-release/maven-release-plugin/). The plugin takes care of bumping the version numbers and tagging the release in the version control system. Using the release plugin facilitates the goal of *usethesource.io* to use semantic versioning.
 
 
