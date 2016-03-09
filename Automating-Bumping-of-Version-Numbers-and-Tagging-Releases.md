@@ -19,6 +19,17 @@ Due to our naming schema, we only change the proposed SCM release tag (i.e., fro
 
 ### Investigating if we can preconfigure our naming schema for the SCM release tag
 
+### Files to edit in depending projects, let's say Rascal:
+
+While the Rascal project uses Tycho to depend on the value project and also has a nested jar inside, these files have to be updated manually:
+
+* META-INF/MANIFEST.MF (update the version numbers)
+* build.properties (update the version numbers)
+* .classpath (update the version numbers)
+* pom.xml (update the version numbers)
+* lib/value-0.5.2.jar  (replace the old 0.5.1 file)
+* lib/value-0.5.2-sources.jar (replace the old 0.5.1 file) 
+
 ### Jenkins build server skips building the canonical release commit
 
 Problem: The maven release plugin performs several commits and pushes them in one go to github. When fetching the updates from github, the Jenkins build server however only performs a build for the last commit, skipping the commit designating the release.
