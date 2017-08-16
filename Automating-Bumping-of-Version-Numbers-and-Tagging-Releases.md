@@ -5,6 +5,10 @@ For deploying releases, please use the `mvn release:prepare` command of the [mav
 
 During development of version 0.5.2 of the rascal-value library, its version number reads 0.5.2-SNAPSHOT. In the version control system there might be several commits that all relate to the running version 0.5.2-SNAPSHOT. Upon releasing a version, the maven release plugin takes that there is exactly one commit with the version string 0.5.2 (without the SNAPSHOT postfix). 
 
+First execute this:
+
+* `mvn release:prepare`
+
 When executing `mvn release:prepare` you get three questions answered:
 > What is the release version for "value"? (org.rascalmpl:value) 0.5.2: : 
 
@@ -16,10 +20,5 @@ Due to our naming schema, we only change the proposed SCM release tag (i.e., fro
 
 After the prepare has succeeded and you have `git push` the new tags, we can do the actual release:
 
-`mvn release:perform`
-
-
-## Current Limitations / TODO's
-
-### Investigating if we can preconfigure our naming schema for the SCM release tag
-
+* `mvn release:perform`
+* `git push`
